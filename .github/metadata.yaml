@@ -1,0 +1,11 @@
+# .github/metadata.yaml
+description: "RSS 2.0 feed types, with an RSS 2.0 XML writer, for Swift."
+topics:
+  - standards
+  - rss
+  - feeds
+  - syndication
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
