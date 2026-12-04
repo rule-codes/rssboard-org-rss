@@ -12,14 +12,15 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "RSS", targets: ["RSS"]),
-        .library(name: "RSS XML", targets: ["RSS XML"]),
-        .library(name: "RSS Foundation Integration", targets: ["RSS Foundation Integration"]),
+        .library(name: "RSS Board RSS", targets: ["RSS Board RSS"]),
+        .library(name: "RSS Board RSS XML", targets: ["RSS Board RSS XML"]),
+        .library(name: "RSS Board RSS Foundation Integration", targets: ["RSS Board RSS Foundation Integration"]),
     ],
     traits: [
-        .trait(name: "XML", description: "RSS XML: a channel as a W3C XML element")
+        .trait(name: "W3CXML", description: "RSS Board RSS XML: a channel as a W3C XML element")
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/cardinal", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-1123", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-3986", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-5322", branch: "main"),
@@ -28,8 +29,9 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "RSS",
+            name: "RSS Board RSS",
             dependencies: [
+                .product(name: "Cardinal", package: "cardinal"),
                 .product(name: "RFC 1123", package: "ietf-rfc-1123"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "RFC 5322", package: "ietf-rfc-5322"),
@@ -37,9 +39,9 @@ let package = Package(
             ]
         ),
         .target(
-            name: "RSS XML",
+            name: "RSS Board RSS XML",
             dependencies: [
-                .target(name: "RSS"),
+                .target(name: "RSS Board RSS"),
                 .product(name: "W3C XML", package: "w3c-xml"),
                 .product(name: "RFC 1123", package: "ietf-rfc-1123"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
@@ -48,9 +50,9 @@ let package = Package(
             ]
         ),
         .target(
-            name: "RSS Foundation Integration",
+            name: "RSS Board RSS Foundation Integration",
             dependencies: [
-                .target(name: "RSS"),
+                .target(name: "RSS Board RSS"),
                 .product(name: "RFC 1123", package: "ietf-rfc-1123"),
                 .product(name: "RFC 1123 Foundation Integration", package: "ietf-rfc-1123"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
@@ -61,29 +63,29 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "RSS Tests",
+            name: "RSS Board RSS Tests",
             dependencies: [
-                .target(name: "RSS"),
+                .target(name: "RSS Board RSS"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "RFC 5322", package: "ietf-rfc-5322"),
                 .product(name: "RFC 5646", package: "ietf-rfc-5646"),
             ]
         ),
         .testTarget(
-            name: "RSS XML Tests",
+            name: "RSS Board RSS XML Tests",
             dependencies: [
-                .target(name: "RSS"),
-                .target(name: "RSS XML"),
+                .target(name: "RSS Board RSS"),
+                .target(name: "RSS Board RSS XML"),
                 .product(name: "W3C XML", package: "w3c-xml"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "RFC 5322", package: "ietf-rfc-5322"),
             ]
         ),
         .testTarget(
-            name: "RSS Foundation Integration Tests",
+            name: "RSS Board RSS Foundation Integration Tests",
             dependencies: [
-                .target(name: "RSS"),
-                .target(name: "RSS Foundation Integration"),
+                .target(name: "RSS Board RSS"),
+                .target(name: "RSS Board RSS Foundation Integration"),
                 .product(name: "RFC 1123", package: "ietf-rfc-1123"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "RFC 5322", package: "ietf-rfc-5322"),
