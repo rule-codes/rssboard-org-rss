@@ -1,6 +1,6 @@
+internal import RFC_3986
 import RFC_3986_Foundation_Integration
 public import RSS
-internal import RFC_3986
 
 extension RSS.Source: Encodable, Decodable {
 

@@ -1,5 +1,5 @@
-public import RFC_5322
 public import RFC_3986
+public import RFC_5322
 
 extension RSS {
 

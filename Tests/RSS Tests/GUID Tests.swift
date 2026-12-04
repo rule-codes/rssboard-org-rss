@@ -1,6 +1,6 @@
+import RFC_3986
 import RSS
 import Testing
-import RFC_3986
 
 enum `GUID Tests` {}
 

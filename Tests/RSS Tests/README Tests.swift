@@ -1,8 +1,8 @@
+import RFC_3986
 import RFC_5322
 import RFC_5646
 import RSS
 import Testing
-import RFC_3986
 
 enum `README Tests` {}
 

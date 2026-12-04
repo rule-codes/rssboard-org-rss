@@ -1,9 +1,9 @@
+internal import RFC_3986
 import RFC_3986_Foundation_Integration
 internal import RFC_5322
 import RFC_5322_Foundation_Integration
 import RFC_5646
 public import RSS
-internal import RFC_3986
 
 extension RSS.Channel: Encodable, Decodable {
 
