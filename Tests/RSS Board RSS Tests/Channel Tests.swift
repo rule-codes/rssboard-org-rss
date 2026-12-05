@@ -1,6 +1,6 @@
-import RFC_3986
-import RFC_5322
-import RFC_5646
+import IETF_RFC_3986
+import IETF_RFC_5322
+import IETF_RFC_5646
 import RSS_Board_RSS
 import Testing
 
@@ -26,7 +26,7 @@ extension `Channel Tests` {
 
         @Test
         func `a channel records publication metadata`() throws {
-            let pubDate = try IETF.RFC.`5322`.Date(
+            let pubDate = try IETF.RFC.`5322`.DateTime(
                 year: 2025,
                 month: 1,
                 day: 1,

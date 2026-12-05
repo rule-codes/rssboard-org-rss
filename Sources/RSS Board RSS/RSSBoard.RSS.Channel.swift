@@ -1,7 +1,7 @@
 public import Cardinal
-public import RFC_3986
-public import RFC_5322
-public import RFC_5646
+public import IETF_RFC_3986
+public import IETF_RFC_5322
+public import IETF_RFC_5646
 
 extension RSSBoard.RSS {
 
@@ -15,8 +15,8 @@ extension RSSBoard.RSS {
         public let copyright: String?
         public let managingEditor: String?
         public let webMaster: String?
-        public let pubDate: IETF.RFC.`5322`.Date?
-        public let lastBuildDate: IETF.RFC.`5322`.Date?
+        public let pubDate: IETF.RFC.`5322`.DateTime?
+        public let lastBuildDate: IETF.RFC.`5322`.DateTime?
         public let categories: [Category]
         public let generator: String?
         public let docs: IETF.RFC.`3986`.URI?
@@ -38,8 +38,8 @@ extension RSSBoard.RSS {
             copyright: String? = nil,
             managingEditor: String? = nil,
             webMaster: String? = nil,
-            pubDate: IETF.RFC.`5322`.Date? = nil,
-            lastBuildDate: IETF.RFC.`5322`.Date? = nil,
+            pubDate: IETF.RFC.`5322`.DateTime? = nil,
+            lastBuildDate: IETF.RFC.`5322`.DateTime? = nil,
             categories: [Category] = [],
             generator: String? = nil,
             docs: IETF.RFC.`3986`.URI? = nil,
@@ -81,8 +81,8 @@ extension RSSBoard.RSS {
             copyright: String? = nil,
             managingEditor: String? = nil,
             webMaster: String? = nil,
-            pubDate: IETF.RFC.`5322`.Date? = nil,
-            lastBuildDate: IETF.RFC.`5322`.Date? = nil,
+            pubDate: IETF.RFC.`5322`.DateTime? = nil,
+            lastBuildDate: IETF.RFC.`5322`.DateTime? = nil,
             categories: [Category] = [],
             generator: String? = nil,
             docs: D? = IETF.RFC.`3986`.URI?.none,

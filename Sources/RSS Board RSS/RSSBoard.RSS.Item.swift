@@ -1,5 +1,5 @@
-public import RFC_3986
-public import RFC_5322
+public import IETF_RFC_3986
+public import IETF_RFC_5322
 
 extension RSSBoard.RSS {
 
@@ -14,7 +14,7 @@ extension RSSBoard.RSS {
         public let comments: IETF.RFC.`3986`.URI?
         public let enclosure: Enclosure?
         public let guid: GUID?
-        public let pubDate: IETF.RFC.`5322`.Date?
+        public let pubDate: IETF.RFC.`5322`.DateTime?
         public let source: Source?
 
         public init(
@@ -26,7 +26,7 @@ extension RSSBoard.RSS {
             comments: IETF.RFC.`3986`.URI? = nil,
             enclosure: Enclosure? = nil,
             guid: GUID? = nil,
-            pubDate: IETF.RFC.`5322`.Date? = nil,
+            pubDate: IETF.RFC.`5322`.DateTime? = nil,
             source: Source? = nil
         ) throws(Error) {
 
@@ -56,7 +56,7 @@ extension RSSBoard.RSS {
             comments: C? = IETF.RFC.`3986`.URI?.none,
             enclosure: Enclosure? = nil,
             guid: GUID? = nil,
-            pubDate: IETF.RFC.`5322`.Date? = nil,
+            pubDate: IETF.RFC.`5322`.DateTime? = nil,
             source: Source? = nil
         ) throws(Error) {
             try self.init(

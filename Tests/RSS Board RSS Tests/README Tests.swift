@@ -1,6 +1,6 @@
-import RFC_3986
-import RFC_5322
-import RFC_5646
+import IETF_RFC_3986
+import IETF_RFC_5322
+import IETF_RFC_5646
 import RSS_Board_RSS
 import Testing
 
@@ -22,7 +22,7 @@ extension `README Tests` {
                         title: "First Post",
                         description: "Hello, world!",
                         link: try IETF.RFC.`3986`.URI("https://example.com/post1"),
-                        pubDate: try IETF.RFC.`5322`.Date(year: 2025, month: 1, day: 1)
+                        pubDate: try IETF.RFC.`5322`.DateTime(year: 2025, month: 1, day: 1)
                     )
                 ]
             )
@@ -55,7 +55,7 @@ extension `README Tests` {
                             type: "audio/mpeg"
                         ),
                         guid: try RSSBoard.RSS.GUID("unique-id-123", isPermaLink: false),
-                        pubDate: try IETF.RFC.`5322`.Date(year: 2025, month: 1, day: 1)
+                        pubDate: try IETF.RFC.`5322`.DateTime(year: 2025, month: 1, day: 1)
                     )
                 ]
             )

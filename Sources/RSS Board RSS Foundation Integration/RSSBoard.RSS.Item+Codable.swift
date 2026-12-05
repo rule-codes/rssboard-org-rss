@@ -1,7 +1,7 @@
-internal import RFC_3986
-import RFC_3986_Foundation_Integration
-internal import RFC_5322
-import RFC_5322_Foundation_Integration
+internal import IETF_RFC_3986
+import IETF_RFC_3986_Foundation_Integration
+internal import IETF_RFC_5322
+import IETF_RFC_5322_Foundation_Integration
 public import RSS_Board_RSS
 
 extension RSSBoard.RSS.Item: Encodable, Decodable {
@@ -31,7 +31,7 @@ extension RSSBoard.RSS.Item: Encodable, Decodable {
             comments: try container.decodeIfPresent(IETF.RFC.`3986`.URI.self, forKey: .comments),
             enclosure: try container.decodeIfPresent(RSSBoard.RSS.Enclosure.self, forKey: .enclosure),
             guid: try container.decodeIfPresent(RSSBoard.RSS.GUID.self, forKey: .guid),
-            pubDate: try container.decodeIfPresent(IETF.RFC.`5322`.Date.self, forKey: .pubDate),
+            pubDate: try container.decodeIfPresent(IETF.RFC.`5322`.DateTime.self, forKey: .pubDate),
             source: try container.decodeIfPresent(RSSBoard.RSS.Source.self, forKey: .source)
         )
     }

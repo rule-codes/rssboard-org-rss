@@ -1,5 +1,5 @@
-internal import RFC_3986
-import RFC_3986_Foundation_Integration
+internal import IETF_RFC_3986
+import IETF_RFC_3986_Foundation_Integration
 public import RSS_Board_RSS
 
 extension RSSBoard.RSS.Enclosure: Encodable, Decodable {

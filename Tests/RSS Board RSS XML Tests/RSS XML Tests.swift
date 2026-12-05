@@ -1,9 +1,9 @@
 #if W3CXML
-    import RFC_5322
+    import IETF_RFC_5322
     import RSS_Board_RSS
     import RSS_Board_RSS_XML
     import Testing
-    import RFC_3986
+    import IETF_RFC_3986
     import W3C_XML
 
     enum `XML Tests` {}
@@ -23,7 +23,7 @@
                             link: try IETF.RFC.`3986`.URI("https://zoek.officielebekendmakingen.nl/stb-2026-368"),
                             enclosure: RSSBoard.RSS.Enclosure(url: try IETF.RFC.`3986`.URI("https://example.org/stb-2026-368.pdf"), length: 1024, type: "application/pdf"),
                             guid: try RSSBoard.RSS.GUID("stb-2026-368", isPermaLink: false),
-                            pubDate: try IETF.RFC.`5322`.Date(year: 2026, month: 11, day: 5)
+                            pubDate: try IETF.RFC.`5322`.DateTime(year: 2026, month: 11, day: 5)
                         )
                     ]
                 )
@@ -59,7 +59,7 @@
                 #expect(guid.textContent == "stb-2026-368")
                 #expect(guid.attributes.first { $0.name.local == "isPermaLink" }?.value == "false")
                 #expect(item.children.first { $0.name.local == "enclosure" }?.attributes.map(\.value) == ["https://example.org/stb-2026-368.pdf", "1024", "application/pdf"])
-                #expect(item.children.first { $0.name.local == "pubDate" }?.textContent == (try IETF.RFC.`5322`.Date(year: 2026, month: 11, day: 5)).description)
+                #expect(item.children.first { $0.name.local == "pubDate" }?.textContent == (try IETF.RFC.`5322`.DateTime(year: 2026, month: 11, day: 5)).description)
             }
         }
     }

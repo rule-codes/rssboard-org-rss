@@ -1,8 +1,8 @@
-internal import RFC_3986
-import RFC_3986_Foundation_Integration
-internal import RFC_5322
-import RFC_5322_Foundation_Integration
-import RFC_5646
+internal import IETF_RFC_3986
+import IETF_RFC_3986_Foundation_Integration
+internal import IETF_RFC_5322
+import IETF_RFC_5322_Foundation_Integration
+import IETF_RFC_5646
 public import RSS_Board_RSS
 
 extension RSSBoard.RSS.Channel: Encodable, Decodable {
@@ -45,9 +45,9 @@ extension RSSBoard.RSS.Channel: Encodable, Decodable {
             copyright: try container.decodeIfPresent(String.self, forKey: .copyright),
             managingEditor: try container.decodeIfPresent(String.self, forKey: .managingEditor),
             webMaster: try container.decodeIfPresent(String.self, forKey: .webMaster),
-            pubDate: try container.decodeIfPresent(IETF.RFC.`5322`.Date.self, forKey: .pubDate),
+            pubDate: try container.decodeIfPresent(IETF.RFC.`5322`.DateTime.self, forKey: .pubDate),
             lastBuildDate: try container.decodeIfPresent(
-                IETF.RFC.`5322`.Date.self,
+                IETF.RFC.`5322`.DateTime.self,
                 forKey: .lastBuildDate
             ),
             categories: try container.decodeIfPresent([RSSBoard.RSS.Category].self, forKey: .categories)

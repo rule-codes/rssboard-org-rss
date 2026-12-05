@@ -1,8 +1,8 @@
 #if W3CXML
-    import RFC_1123
-    import RFC_3986
-    import RFC_5322
-    import RFC_5646
+    import IETF_RFC_1123
+    import IETF_RFC_3986
+    import IETF_RFC_5322
+    import IETF_RFC_5646
     public import RSS_Board_RSS
     public import W3C_XML
 
