@@ -14,7 +14,7 @@ extension RSSBoard.RSS.Channel: Encodable, Decodable {
         case language
         case copyright
         case managingEditor
-        case webMaster
+        case technicalContact = "webMaster"
         case pubDate
         case lastBuildDate
         case categories
@@ -44,7 +44,7 @@ extension RSSBoard.RSS.Channel: Encodable, Decodable {
             language: language,
             copyright: try container.decodeIfPresent(String.self, forKey: .copyright),
             managingEditor: try container.decodeIfPresent(String.self, forKey: .managingEditor),
-            webMaster: try container.decodeIfPresent(String.self, forKey: .webMaster),
+            technicalContact: try container.decodeIfPresent(String.self, forKey: .technicalContact),
             pubDate: try container.decodeIfPresent(IETF.RFC.`5322`.DateTime.self, forKey: .pubDate),
             lastBuildDate: try container.decodeIfPresent(
                 IETF.RFC.`5322`.DateTime.self,
@@ -72,7 +72,7 @@ extension RSSBoard.RSS.Channel: Encodable, Decodable {
         try container.encodeIfPresent(language, forKey: .language)
         try container.encodeIfPresent(copyright, forKey: .copyright)
         try container.encodeIfPresent(managingEditor, forKey: .managingEditor)
-        try container.encodeIfPresent(webMaster, forKey: .webMaster)
+        try container.encodeIfPresent(technicalContact, forKey: .technicalContact)
         try container.encodeIfPresent(pubDate, forKey: .pubDate)
         try container.encodeIfPresent(lastBuildDate, forKey: .lastBuildDate)
         try container.encode(categories, forKey: .categories)

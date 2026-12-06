@@ -14,7 +14,7 @@ extension RSSBoard.RSS {
         public let language: IETF.RFC.`5646`.Tag?
         public let copyright: String?
         public let managingEditor: String?
-        public let webMaster: String?
+        public let technicalContact: String?
         public let pubDate: IETF.RFC.`5322`.DateTime?
         public let lastBuildDate: IETF.RFC.`5322`.DateTime?
         public let categories: [Category]
@@ -37,7 +37,7 @@ extension RSSBoard.RSS {
             language: IETF.RFC.`5646`.Tag? = nil,
             copyright: String? = nil,
             managingEditor: String? = nil,
-            webMaster: String? = nil,
+            technicalContact: String? = nil,
             pubDate: IETF.RFC.`5322`.DateTime? = nil,
             lastBuildDate: IETF.RFC.`5322`.DateTime? = nil,
             categories: [Category] = [],
@@ -57,7 +57,7 @@ extension RSSBoard.RSS {
             self.language = language
             self.copyright = copyright
             self.managingEditor = managingEditor
-            self.webMaster = webMaster
+            self.technicalContact = technicalContact
             self.pubDate = pubDate
             self.lastBuildDate = lastBuildDate
             self.categories = categories
@@ -80,7 +80,7 @@ extension RSSBoard.RSS {
             language: IETF.RFC.`5646`.Tag? = nil,
             copyright: String? = nil,
             managingEditor: String? = nil,
-            webMaster: String? = nil,
+            technicalContact: String? = nil,
             pubDate: IETF.RFC.`5322`.DateTime? = nil,
             lastBuildDate: IETF.RFC.`5322`.DateTime? = nil,
             categories: [Category] = [],
@@ -101,7 +101,7 @@ extension RSSBoard.RSS {
                 language: language,
                 copyright: copyright,
                 managingEditor: managingEditor,
-                webMaster: webMaster,
+                technicalContact: technicalContact,
                 pubDate: pubDate,
                 lastBuildDate: lastBuildDate,
                 categories: categories,

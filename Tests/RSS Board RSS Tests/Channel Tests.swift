@@ -41,7 +41,7 @@ extension `Channel Tests` {
                 language: try IETF.RFC.`5646`.Tag("en-US"),
                 copyright: "© 2025",
                 managingEditor: "editor@example.com",
-                webMaster: "webmaster@example.com",
+                technicalContact: "webmaster@example.com",
                 pubDate: pubDate,
                 generator: "My Generator"
             )
@@ -49,7 +49,7 @@ extension `Channel Tests` {
             #expect(channel.language?.value == "en-US")
             #expect(channel.copyright == "© 2025")
             #expect(channel.managingEditor == "editor@example.com")
-            #expect(channel.webMaster == "webmaster@example.com")
+            #expect(channel.technicalContact == "webmaster@example.com")
             #expect(channel.pubDate == pubDate)
             #expect(channel.generator == "My Generator")
         }

@@ -26,7 +26,7 @@
                 channel.language.map { W3C.XML.Element(rss: "language", $0.description) },
                 channel.copyright.map { W3C.XML.Element(rss: "copyright", $0) },
                 channel.managingEditor.map { W3C.XML.Element(rss: "managingEditor", $0) },
-                channel.webMaster.map { W3C.XML.Element(rss: "webMaster", $0) },
+                channel.technicalContact.map { W3C.XML.Element(rss: "webMaster", $0) },
                 channel.pubDate.map { W3C.XML.Element(rss: "pubDate", $0.description) },
                 channel.lastBuildDate.map { W3C.XML.Element(rss: "lastBuildDate", $0.description) },
             ].compactMap { $0.map(W3C.XML.Content.element) }
