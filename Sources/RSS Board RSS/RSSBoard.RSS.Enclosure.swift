@@ -19,16 +19,3 @@ extension RSSBoard.RSS {
         }
     }
 }
-
-extension RSSBoard.RSS.Enclosure {
-
-    @available(*, deprecated, message: "rewrite: Enclosure.init(url: $0, length: Cardinal(UInt($1)), type: $2)")
-    @_disfavoredOverload
-    public init(
-        url: some IETF.RFC.`3986`.URI.Representable,
-        length: Int,
-        type: String
-    ) {
-        self.init(url: url, length: Cardinal(UInt(length)), type: type)
-    }
-}
